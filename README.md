@@ -1,36 +1,25 @@
 # SOC Log Analyzer
 
-## 🔍 Description
-A Python-based tool to analyze authentication logs and detect suspicious login attempts (brute-force attacks).
+## 📌 Overview
+A Python-based SOC tool that analyzes login logs to detect suspicious authentication attempts and potential security threats.
 
 ## 🚀 Features
-- Detects failed login attempts
-- Identifies suspicious IPs using threshold logic
-- Assigns severity levels (MEDIUM / HIGH)
-- Extracts timestamps of attacks
-- Saves suspicious IPs to a file
+- Detects failed login attempts  
+- Identifies suspicious login patterns  
+- Generates alert severity levels  
+- Provides structured log analysis  
 
-## 🛠️ Technologies Used
-- Python
-- Regex
-- Collections (Counter)
+## 🧠 Detection Logic
+- Multiple failed login attempts  
+- Unusual login patterns  
+- Repeated access attempts  
 
-## ▶️ Usage
-python log_analyzer.py
+## 📁 Project Structure
+soc-log-analyzer/
+│── analyzer.py  
+│── logs.csv  
+│── README.md  
 
-Enter:
-sample_auth.log
-
-## 📊 Sample Output
-- Total failed attempts
-- Unique IPs
-- Suspicious IPs with severity
-- Attack timestamps
-
-## 🎯 Skills Demonstrated
-- Log Analysis
-- Threat Detection
-- SOC Investigation
-
-## ⚠️ Disclaimer
-For educational purposes only.
+## ▶️ How to Run
+```bash
+python analyzer.py
